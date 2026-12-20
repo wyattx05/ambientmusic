@@ -23,7 +23,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir _site
-          cp index.html Packages com.wyattx05.ambientmusic_1.0.0-30+debug_iphoneos-arm.deb .nojekyll _site/
+          cp index.html Packages com.wyattx05.ambientmusic_1.0.0-31+debug_iphoneos-arm.deb .nojekyll _site/
           bzip2 -k -9 _site/Packages
       - uses: actions/upload-pages-artifact@v3
         with:
