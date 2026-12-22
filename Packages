@@ -1,6 +1,6 @@
 Package: com.wyattx05.ambientmusic
 Name: ambientmusic
-Version: 1.0.0-32+debug
+Version: 1.0.0-93+debug
 Architecture: iphoneos-arm
 Description: Colors the iOS 10 Music Now Playing background from album artwork.
 Maintainer: AmbientMusic Maintainer
@@ -10,7 +10,7 @@ Depends: mobilesubstrate, preferenceloader
 Conflicts: com.wyattx05.colornowplaying
 Replaces: com.wyattx05.colornowplaying
 Installed-Size: 180
-Filename: ./com.wyattx05.ambientmusic_1.0.0-32+debug_iphoneos-arm.deb
+Filename: ./com.wyattx05.ambientmusic_1.0.0-93+debug_iphoneos-arm.deb
 Size: 28680
 MD5sum: ac0d3454a9e91af50e39a41c40ddb25c
 SHA256: 7546edf437ca13db83f984f2eba07a55cd4ba1418ddda5af3a18ee6c2d4ef544
