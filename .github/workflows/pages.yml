@@ -22,9 +22,24 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Prepare site
         run: |
+          sudo apt-get update
+          sudo apt-get install -y dpkg-dev apt-utils
           mkdir _site
-          cp index.html Packages com.wyattx05.ambientmusic_1.0.0_iphoneos-arm.deb .nojekyll _site/
-          bzip2 -k -9 _site/Packages
+          cp index.html .nojekyll ./*.deb _site/
+          cd _site
+          dpkg-scanpackages -m . /dev/null > Packages
+          bzip2 -kf9 Packages
+          gzip -kf9n Packages
+          apt-ftparchive \
+            -o APT::FTPArchive::Release::Origin="AmbientMusic" \
+            -o APT::FTPArchive::Release::Label="AmbientMusic" \
+            -o APT::FTPArchive::Release::Suite="stable" \
+            -o APT::FTPArchive::Release::Codename="ios" \
+            -o APT::FTPArchive::Release::Architectures="iphoneos-arm" \
+            -o APT::FTPArchive::Release::Components="main" \
+            -o APT::FTPArchive::Release::Description="AmbientMusic repo by wyattx05" \
+            release . > ../Release
+          mv ../Release Release
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
