@@ -1,4 +1,4 @@
-# ambientmusic
+<h1><img src="assets/ambientmusicicon.png" width="40" align="center"> Ambient Music</h1>
 Add color to your ios 10 music app!
 
 Tested on an iphone 5s running ios 10.3.3
@@ -18,6 +18,6 @@ Tested on an iphone 5s running ios 10.3.3
 </table>
 
 ## To add & fix:
-- color to now playing in control center
+- Color to now playing in control center
 - Glitches with loading artwork backgrounds
 - Text visibility in albums
