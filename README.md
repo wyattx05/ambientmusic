@@ -1,4 +1,9 @@
-<h1><img src="assets/ambientmusicicon.png" width="40" align="center"> Ambient Music</h1>
+<div align="center">
+<img src="assets/ambientmusicicon.png" width="40" align="center">
+
+
+# Ambient Music
+
 Add color to your ios 10 music app!
 
 Tested on an iphone 5s running ios 10.3.3
